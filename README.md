@@ -2,6 +2,8 @@
 
 Check a corpus or dataset for records you cannot trace back to a source.
 
+[![CI](https://github.com/midnghtsapphire/corpus-provenance-audit/actions/workflows/ci.yml/badge.svg)](https://github.com/midnghtsapphire/corpus-provenance-audit/actions/workflows/ci.yml)
+
 By Audrey Walter-Evans (ORCID [0009-0004-9108-3995](https://orcid.org/0009-0004-9108-3995)). MIT license.
 
 ## The problem
