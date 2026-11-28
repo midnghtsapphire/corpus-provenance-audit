@@ -1,0 +1,48 @@
+# Sample config for the synthetic example data. Copy it and change the column names.
+name = "example-harbor-ledger"
+
+# Provenance fields a record should carry, besides the volume tag.
+required = ["page", "label", "hash"]
+
+# Columns to check for number format and unit drift.
+numeric_fields = ["count"]
+
+# Logical field -> column name in your file. Leave a field out if you do not have it.
+# Dotted names reach into nested JSON, for example "source.page".
+[fields]
+id = "id"
+volume = "volume"
+page = "page"
+label = "label"
+hash = "hash"
+text = "text"
+split = "split"
+verified = "verified"
+
+[context]
+# Set true if the corpus feeds medical or other safety-critical work.
+# Medium findings then count as high, and the report says so.
+critical_use = false
+# 0 = scan first, 3 = default.
+scan_priority = 3
+
+[duplicates]
+near_threshold = 0.85
+near_min_length = 8
+
+[units]
+field = "unit"
+[units.groups]
+kg = ["kg", "Kg", "kilogram", "kilograms"]
+
+# Used only by `corpus-audit screen`. Prices are USD per 1M tokens. Check the live price list.
+[screen]
+model = "deepseek/deepseek-v4.1-flash"
+price_in = 0.051
+price_out = 0.567
+# Papers that mention these terms are screened first (priority 0).
+priority_terms = ["clinical", "medical", "patient", "safety-critical"]
+
+# Optional sub-caps. Folders named tier0, tier1 ... run in order. The overall cap still applies.
+[screen.tier_caps]
+tier0 = 5.0

@@ -1,0 +1,27 @@
+# EXAMPLE DATA: synthetic records for tests and demos. Invented. Not from any real corpus.
+id,volume,page,label,hash,text,split,count,unit,verified
+EX-001,Vol A,10,L1,db80b9c35b9018cb,the red barge carried lamp oil to the north quay,train,10 kg,kg,yes
+EX-002,Vol A,11,L2,33906eb2beabb0ee,two crates of dried figs were left at the tide gate,train,20 kg,kg,yes
+EX-003,Vol A,12,L3,deadbeefdeadbeef,grain measured twice at the long shed before noon,train,30 kg,kg,no
+EX-004,Vol A,13,L4,c00dbe3986aa3774,the ferryman sold six ropes to the salt works,train,40 kg,kg,no
+EX-005,Vol A,99,L5,16b8b56dca8feecb,a blue sail was mended near the old lighthouse,train,50 kg,kg,no
+EX-006,Vol A,15,L6,dd7845247c7da2c1,tin cups counted at the market stair on the third day,train,60 kg,kg,no
+EX 007,Vol B,16,L7,5e418d92a35ca156,wool bales moved from the east dock to the cart yard,train,70 kg,kg,no
+EX-008,Vol B,17,L8,bf698d6754051efa,the harbor clerk wrote the tally on a wax strip,train,80 kg,kg,no
+EX-009,Vol B,18,L9,08cf7893af89f202,four jars of olive paste sent to the hill kitchen,train,90 kg,kg,no
+EX-010,Vol B,19,L10,9daf020feb13146b,barley sacks stacked beside the broken crane,test,100 kg,kg,no
+EX-011,Vol B,20,L11,8cde033e3f6d5fcf,the night watch reported a loose chain at pier nine,test,110 kg,kg,no
+EX-012,Vol B,21,L12,cf14a12715c2a44e,copper nails were weighed and sealed at dawn,test,120 kg,kg,no
+EX-013,Vol B,30,L13,,fresh bread arrived late for the morning crew,train,75 kg,kg,no
+EX-014,Vol B,,,,the lantern keeper trimmed wicks for the long fog,train,20 kg,Kg,no
+EX-015,Vol B,,,,salt fish packed in reeds for the inland road,train,21 kg,Kg,no
+EX-016,Vol B,,,,a small skiff drifted past the outer buoy,train,22 kg,Kg,no
+EX-017,Vol B,,,,timber planks were sorted by length at the yard,train,23 kg,Kg,no
+EX-018,,,,,the tax officer counted every barrel twice,train,"1,250 kg",kilograms,no
+EX-020,Vol A,44,L20,db80b9c35b9018cb,THE RED BARGE CARRIED LAMP OIL TO THE NORTH QUAY,test,10 kg,kg,no
+EX-021,Vol A,45,L21,2d711642b726b044,the red barge carried lamp oil to the north quays,test,10 kg,kg,no
+EX 023,Vol A,47,L23,594e519ae499312b,wax tablets were wiped clean after the audit,train,30 kg,kg,no
+EX-023,Vol A,47,L23,594e519ae499312b,"wax tablets were wiped clean after the audit again, and later in the week",train,30 kg,kg,no
+EX-024,Vol A,48,L24,18ac3e7343f01689,count of lamps: ٣٠ at the east door,train,٣٠ kg,kg,no
+EX-025,Vol A,49,L25,3f79bb7b435b0532,count of lamps: 30 at the east door,train,30 g,kg,no
+ex25b,Vol A,50,L26,252f10c83610ebca,six oars were found under the pier ladder,train,6 kg,lb,no

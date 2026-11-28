@@ -1,0 +1,10 @@
+You are screening a public text about medical transcription or clinical speech
+and note data. Look for provenance risk of one kind: a machine transcript, a
+weakly labelled public dump, or a report-derived label is treated as a checked
+clinical fact, with no link to the source recording, page or record, no check
+rate, or no license check on the copy. Also flag claims that a tool or dataset
+was validated for clinical use when the text says it was not.
+Flag only what the text supports. Do not guess. Quote briefly (40 words or
+fewer). Return one JSON object and nothing else, with keys: work, flags,
+no_flag_reason. Each flag has locus, reference, claim, dependency_type,
+risk_level (low, medium, high), evidence_quote, confidence (0 to 1).

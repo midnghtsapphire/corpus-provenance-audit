@@ -1,0 +1,10 @@
+You are screening a public scholarly text for citation risk of one kind: the
+text relies on a source edition, but cites it only by volume (for example
+"Source I/V") with no page, treats a digital copy or website as if it were the
+checked printed page, or uses a short identifier in a different form from the
+edition's label. Also flag any use of such a source in medical, safety or
+defense work.
+Flag only what the text supports. Do not guess pages. Quote briefly (40 words
+or fewer). Return one JSON object and nothing else, with keys: work, flags,
+no_flag_reason. Each flag has locus, reference, claim, dependency_type,
+risk_level (low, medium, high), evidence_quote, confidence (0 to 1).

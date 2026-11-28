@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+.pytest_cache/
+build/
+dist/
+# Output of the tool. Keep reports out of the repo unless you mean to share them.
+audit-out/
+screen-out/
+screen-cache/
+screen-logs/
+reports/
+.env
